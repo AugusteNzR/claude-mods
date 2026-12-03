@@ -1,1 +1,1 @@
-{ "name": "weekly-usage", "version": "0.2.0", "description": "Affiche l'utilisation hebdomadaire au-dessus de la saisie et ouvre une nouvelle page « sujet (n) » quand le contexte devient lourd", "author": { "name": "AugusteNzR" }, "license": "MIT", "types": "./types/index.d.ts" }
+{ "name": "weekly-usage", "version": "0.2.1", "description": "Affiche l'utilisation hebdomadaire au-dessus de la saisie et ouvre une nouvelle page « sujet (n) » quand le contexte devient lourd", "author": { "name": "AugusteNzR" }, "license": "MIT", "types": "./types/index.d.ts" }

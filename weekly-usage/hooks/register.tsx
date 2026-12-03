@@ -18,7 +18,7 @@ const REPO = 'https://github.com/AugusteNzR/claude-mods'
 
 // The next page runs on a fresh machine: tell it how to bring the mod back.
 const CARRY_MODS =
-  `Mods : lance \`git ls-remote ${REPO}\`. S'il répond, ajoute au prompt de la nouvelle session : « D'abord, charge le skill plugin-authoring, ` +
+  `Mods : lance \`git ls-remote ${REPO}\`. S'il répond, ajoute au prompt de la nouvelle session : « D'abord, si \`claude plugin list\` montre weekly-usage, ne fais rien de plus pour les mods ; sinon charge le skill plugin-authoring, ` +
   `clone ${REPO} dans le scratchpad et copie son dossier weekly-usage (sans .git) dans le dossier de mods que le skill indique, puis continue. » ` +
   "Sinon, lis les fichiers du mod (plugin.json, hooks/hooks.json, hooks/register.tsx, types/index.d.ts) sous le dossier de mods de cette session et ajoute au prompt : " +
   "« D'abord, charge le skill plugin-authoring et écris ces fichiers à l'identique dans un dossier weekly-usage du dossier de mods qu'il indique : » + leur contenu exact."
