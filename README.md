@@ -4,10 +4,8 @@ Mods pour Claude Code.
 
 ## weekly-usage
 
-- **Barre « Hebdo »** au-dessus de la zone de saisie : pourcentage utilisé de la limite sur 7 jours (vert, jaune à 70 %, rouge à 90 %) et temps restant avant la remise à zéro. Indique aussi « contexte XX% → /suite » quand la conversation devient lourde.
+- **Barre « Hebdo »** au-dessus de la zone de saisie : pourcentage utilisé de la limite sur 7 jours (vert, jaune à 70 %, rouge à 90 %) et temps restant avant la remise à zéro.
 - **`/hebdo`** : réaffiche l'utilisation hebdomadaire.
-- **`/suite [sujet]`** : ouvre une nouvelle session « sujet (n) » avec un résumé court de la conversation, pour dépenser moins de tokens.
-- **Suite automatique** : au-delà de 150k tokens de contexte, le message suivant est transmis à une nouvelle session « titre (n) » avec un résumé et le mod lui-même.
 
 Les chiffres d'utilisation n'existent qu'avec un abonnement Claude.
 
