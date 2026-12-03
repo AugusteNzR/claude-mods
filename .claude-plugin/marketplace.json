@@ -1,0 +1,5 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "AugusteNzR" },
+  "plugins": [{ "name": "weekly-usage", "source": "./weekly-usage" }]
+}
